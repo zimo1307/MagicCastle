@@ -1,0 +1,50 @@
+# ===== Unity 自动生成的文件夹（可随时重新生成，不需要上传）=====
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Unity 资源商店工具
+/[Aa]ssets/AssetStoreTools*
+
+# Visual Studio / Rider 生成的工程文件和缓存
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity 崩溃报告、打包产物
+sysinfo.txt
+crashlytics-build.properties
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Gradle / Android
+.gradle/
+/[Aa]ssets/[Pp]lugins/[Aa]ndroid/gradleTemplate.properties
+
+# 系统垃圾文件
+.DS_Store
+Thumbs.db
+Desktop.ini
